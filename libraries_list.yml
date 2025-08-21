@@ -1,0 +1,38 @@
+name: mldl4genomics
+channels:
+  - pytorch
+  - pyg
+  - conda-forge
+  - defaults
+dependencies:
+  # Core Python
+  - python=3.10
+
+  # Torch + CUDA (adjust cudatoolkit if CPU-only)
+  - pytorch
+  - torchvision
+  - torchaudio
+#  - pytorch-cuda=11.8  # CPU-only
+
+  # PyTorch Geometric & deps
+  - pyg
+  - pytorch-scatter
+  - pytorch-sparse
+  - pytorch-cluster
+  - pytorch-spline-conv
+  - torch-geometric
+
+  # Scientific stack
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+
+  # Bioinformatics
+  - biopython
+
+  # Notebook ecosystem
+  - jupyterlab
+  - ipykernel
+  - jupytext
